@@ -58,6 +58,19 @@
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Gagan-29&show_icons=true&theme=radical" alt="Gagan-29's GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gagan-29&layout=compact&theme=radical" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gagan-29&theme=rogue" alt="Contribution Graph"/>
+</p>
+
+---
+
 ## 🎯 Hobbies & Interests
 
 - 🧩 Problem Solving
